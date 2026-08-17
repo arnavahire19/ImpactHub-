@@ -58,7 +58,7 @@ git --version
 ### Step 1: Clone the Repository
 Open your terminal and run:
 ```bash
-git clone https://github.com/arnavahire19/ImpactHub.git
+git clone https://github.com/arnavahire19/ImpactHub-.git ImpactHub
 cd ImpactHub
 ```
 
